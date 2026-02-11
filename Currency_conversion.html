@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chuyển đổi tiền tệ</title>
+</head>
+<style>
+  table{
+    text-align: center;
+    width: 500px;
+  }
+</style>
+<body>
+<form method="get" action="Currency_conversion.html">
+  <table>
+    <tr>
+      <th>Số lượng</th>
+      <th>Từ đơn vị</th>
+      <th>Sang đơn vị</th>
+    </tr>
+    <tr>
+      <td><input type="number" id="money"></td>
+      <td><select id="currency1">
+        <option value="VND">VND</option>
+        <option value="USD">USD</option>
+      </select></td>
+      <td>
+        <select id="currency2">
+          <option value="USD">USD</option>
+          <option value="VND">VND</option>
+        </select>
+      </td>
+      <td><button type="button" onclick="chuyenDoi()">Chuyển đổi</button> </td>
+    </tr>
+    <tr>
+      <td id="ketQua" colspan="4"></td>
+    </tr>
+  </table>
+</form>
+</body>
+<script src="index.js"></script>
+</html>
